@@ -10,8 +10,7 @@ This content from perf.wiki.kernel.org to markdown format.
 
 ![image](https://github.com/user-attachments/assets/fef7f46a-6fb0-45c2-8070-2e406ac9e795)
 
-2. Go to App Passwords Page and Setup App Passwords.
-- https://myaccount.google.com/apppasswords
+2. Go to [2-step verification](https://support.google.com/accounts/answer/185839) and [App Passwords Page](https://myaccount.google.com/apppasswords) and Setup App Passwords.
 
 ![image](https://github.com/user-attachments/assets/627e2cf9-c06a-4ab7-b112-529380390a02)
 
