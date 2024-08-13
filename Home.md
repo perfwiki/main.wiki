@@ -5,6 +5,8 @@ This content from perf.wiki.kernel.org to markdown format.
 
 # Easy Linux Kernel contribution guide
 
+## Using Gmail
+
 1. Go to gmail and enable the IMAP.
 - https://mail.google.com/mail/u/0/?ogbl#settings/fwdandpop
 
