@@ -30,3 +30,9 @@ This content from perf.wiki.kernel.org to markdown format.
         smtpUser = This-is-my-gmail@gmail.com
         smtpPass = CAUTION-THIS-IS-APP-PASSWORD-FILED-DO-NOT-DISCLOSE-ANYONE
 ```
+
+4. You can try sending an email to yourself to make sure everything is working correctly.
+
+```
+ $ git send-email --to='This-is-my-gmail@gmail.com'
+```
