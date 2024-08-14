@@ -37,3 +37,57 @@ This content from perf.wiki.kernel.org to markdown format.
 ```
  $ git send-email --to='This-is-my-gmail@gmail.com'
 ```
+
+## Make some patch file
+
+Staging your updated code.
+
+```
+ $ git status
+ $ git add <modified or added file path>
+```
+
+Create a commit message using an existing commit as a reference and customizing the content, formatting, etc.
+
+Add summary commit message
+```
+ $ git commit
+```
+
+If you need some update your commit, then do `--amend`.
+
+If you need to updating previous commit, update your commit.
+```
+ $ git commit --amend
+```
+
+Check up your commit.
+```
+ $ git log -p
+```
+
+Make a patch file.
+```
+$ git format-patch -1
+$ ls
+0000-MY-PATCH.patch
+```
+
+Check my patch file. And update if there are messages.
+```
+$ scripts/checkpatch.pl 0000-MY-PATCH.patch
+```
+
+## git send-email patch
+
+We can use smtp-pass parameters.
+```
+$ scripts/get_maintainer.pl $MY_PATCH_APPLIED_FILE
+```
+
+```
+$ git send-email --smtp-pass=$APP_PASSWORD  --confirm=always  --to='I am Maintainer <maintainer@mail.com>; I am Reviewer <reviewer@kernel.org>' --cc="this-is-mailing-lists@vger.kernel.org" -M -1
+```
+
+You can check the 2xx message when mail sent from your terminal and go to search the corresponding part on `this-is-mailing vger` in the google search bar.
+
