@@ -3,6 +3,9 @@
 This content from perf.wiki.kernel.org to markdown format.
 - https://lore.kernel.org/linux-perf-users/7f2b1c74-4087-4da4-94eb-51d37f3d8fc2@gmail.com/T/#u
 
+How to mirror Github → Gitlab
+- https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository#mirroring-a-repository
+
 # Easy Linux Kernel contribution guide
 
 ## Using Gmail
